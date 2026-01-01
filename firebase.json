@@ -1,5 +1,5 @@
 {
-  "hosting": {
+  "Hosting": {
     "public": ".",
     "ignore": [
       "firebase.json",

@@ -249,7 +249,7 @@ async function generateDailyList() {
         scheduleBody.innerHTML = `<tr><td colspan="6" style="color:red; text-align:center;">Error: ${err.message}</td></tr>`;
     }
 }
-
+//naima
 function renderTable(data) {
     if (data.length === 0) {
         scheduleBody.innerHTML = '<tr><td colspan="6" style="text-align:center; padding:30px; color:#888;">No classes scheduled for today.</td></tr>';
